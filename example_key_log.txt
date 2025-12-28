@@ -1,0 +1,16 @@
+
+--- Logging started at 2025-12-28 23:45:22.216353 ---
+hi 
+this is simple keylogger program
+
+[Logging stopped]
+
+--- Logging started at 2025-12-28 23:45:39.609985 ---
+hi 
+welcome
+technology used in keyloggers
+python3
+file handling
+datetime module
+
+[Logging stopped]
